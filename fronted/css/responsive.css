@@ -6,22 +6,23 @@
         flex-direction: column; 
         gap: 1rem; 
     }
+    .hero-section {
+        padding: 2.5rem 6%;
+        min-height: 300px;
+    }
+    .hero-content h1 {
+        font-size: 2.1rem;
+    }
 }
 @media (max-width: 480px) {
     .container {
         padding: 1rem 4%;
     }
 
-    .main-header { 
-        flex-direction: column; 
-        gap: 1rem; 
-    }
-
     .hero-section {
-        padding: 0 5%;
+        padding: 2.2rem 5%;
+        min-height: auto;
         height: auto;
-        padding-top: 3rem;
-        padding-bottom: 3rem;
     }
 
     .hero-content h1 {
@@ -37,7 +38,8 @@
         gap: 10px;
     }
 
-    .btn-primary, .btn-secondary {
+    .hero-buttons .btn-primary,
+    .hero-buttons .btn-secondary {
         width: 100%;
         text-align: center;
     }
@@ -59,10 +61,6 @@
     .modal-content {
         width: 95%;
         padding: 1.2rem;
-    }
-
-    .admin-layout { 
-        flex-direction: column; 
     }
 
     table {
